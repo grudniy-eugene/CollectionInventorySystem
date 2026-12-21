@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1721d3fe840bad44ba31b8b480bcda0, type: 3}
+  m_Name: Set_FireRelics
+  m_EditorClassIdentifier: Assembly-CSharp::Azulon.Collection.ItemSetDefinition
+  _id: fire_relics
+  _displayName: Fire Relics
+  _accentColor: {r: 1, g: 0.45, b: 0.2, a: 1}
+  _requiredItems:
+  - {fileID: 11400000, guid: 4def0e2912cc8a241abf6853e64dbd1c, type: 2}
+  - {fileID: 11400000, guid: 0dd188b56b32990438ca4988b4973a11, type: 2}
+  - {fileID: 11400000, guid: 586f70ebd8ee0484d9f4f2bbe5962c59, type: 2}
+  _rewardDescription: Complete the Fire set to unlock +5 Power.
+  _rewardAmount: 5
+  _rewardEffect: {fileID: 11400000, guid: d0815c4cbc65c7b4d9b1bf0ca4668503, type: 2}

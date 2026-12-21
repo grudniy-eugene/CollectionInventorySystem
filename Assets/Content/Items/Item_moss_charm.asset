@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c2d5c9043ec274439a4804758ee60f2, type: 3}
+  m_Name: Item_moss_charm
+  m_EditorClassIdentifier: Assembly-CSharp::Azulon.Collection.ItemDefinition
+  id: moss_charm
+  displayName: Moss Charm
+  description: Soft growth that never withers.
+  icon: {fileID: 21300000, guid: fcf319ca4be1c0b49b6d1b91101fcfea, type: 3}
+  rarity: 0
+  power: 2
+  itemSet: {fileID: 11400000, guid: 1a87fc071c2d3aa429dbdf2ac5db647a, type: 2}

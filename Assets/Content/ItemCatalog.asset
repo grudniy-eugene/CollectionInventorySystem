@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c2f1f8546a1b444f9ae90de88f3c496, type: 3}
+  m_Name: ItemCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Azulon.Collection.ItemCatalog
+  items:
+  - {fileID: 11400000, guid: 4def0e2912cc8a241abf6853e64dbd1c, type: 2}
+  - {fileID: 11400000, guid: 0dd188b56b32990438ca4988b4973a11, type: 2}
+  - {fileID: 11400000, guid: 586f70ebd8ee0484d9f4f2bbe5962c59, type: 2}
+  - {fileID: 11400000, guid: 6e1c90158f442d6478ff3417dc117af9, type: 2}
+  - {fileID: 11400000, guid: 3734e35686ecda045a778aa21a1b8a5a, type: 2}
+  - {fileID: 11400000, guid: 9bf59ce6a422a5e429f84f8e5a14b26f, type: 2}
+  - {fileID: 11400000, guid: 8936932d2eee9fa468c69111f5dda33c, type: 2}
+  - {fileID: 11400000, guid: dcbee9ca78eef6341b426de6add878b1, type: 2}
+  - {fileID: 11400000, guid: 99fd8b1167acd6d478fc27b3bbdf0746, type: 2}
+  sets:
+  - {fileID: 11400000, guid: f2bb8d1bacaadec4a84fdb4819457098, type: 2}
+  - {fileID: 11400000, guid: 1a87fc071c2d3aa429dbdf2ac5db647a, type: 2}
+  - {fileID: 11400000, guid: f5e13494f89992b41991576c4b9c65c1, type: 2}

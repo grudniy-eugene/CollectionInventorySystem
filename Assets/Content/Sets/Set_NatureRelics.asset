@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1721d3fe840bad44ba31b8b480bcda0, type: 3}
+  m_Name: Set_NatureRelics
+  m_EditorClassIdentifier: Assembly-CSharp::Azulon.Collection.ItemSetDefinition
+  _id: nature_relics
+  _displayName: Nature Relics
+  _accentColor: {r: 0.35, g: 0.85, b: 0.4, a: 1}
+  _requiredItems:
+  - {fileID: 11400000, guid: 6e1c90158f442d6478ff3417dc117af9, type: 2}
+  - {fileID: 11400000, guid: 3734e35686ecda045a778aa21a1b8a5a, type: 2}
+  - {fileID: 11400000, guid: 9bf59ce6a422a5e429f84f8e5a14b26f, type: 2}
+  _rewardDescription: Complete the Nature set to unlock +5 Health.
+  _rewardAmount: 5
+  _rewardEffect: {fileID: 11400000, guid: 373f7a153ef9672468ab81ad3f895231, type: 2}
